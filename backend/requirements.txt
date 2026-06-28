@@ -1,0 +1,30 @@
+# DynaCardio backend dependencies
+# Compatible with Python 3.13
+
+# ECG data loading
+wfdb
+
+# Signal processing & feature extraction
+neurokit2
+scipy
+numpy
+
+# ML model
+scikit-learn
+xgboost
+joblib
+
+# Message queue
+pika
+
+# API + WebSocket server
+fastapi
+uvicorn[standard]
+websockets
+
+# Data
+pandas
+
+# Utilities
+python-dotenv
+loguru
